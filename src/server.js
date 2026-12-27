@@ -16,6 +16,9 @@ http.createServer(async (req, res) => {
     const { item } = JSON.parse(body || "{}");
     res.setHeader("Content-Type", "application/json");
     res.end(JSON.stringify(await addOrder(db, item || "unnamed")));
+  } else if (req.url === "/api/health" && req.method === "GET") {
+    res.setHeader("Content-Type", "application/json");
+    res.end(JSON.stringify({ ok: true }));
   } else if (req.url === "/api/hello") {
     res.setHeader("Content-Type", "application/json");
     res.end(JSON.stringify({ customer: "Acme", message: "hello from the acme backend" }));
