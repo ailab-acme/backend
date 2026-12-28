@@ -6,3 +6,4 @@ Made-up backend for the AI-Lab sandbox spike, customer "Acme". No real data and 
 - `npm install && npm test`: a Testcontainers test against a throwaway Postgres; needs Docker.
 
 The database password in `compose.yaml` is a local placeholder for a throwaway container.
+Developer B, round 11.
